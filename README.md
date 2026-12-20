@@ -1,4 +1,4 @@
-# CS360-Mobile-Architect-Programming
+# CS360 Mobile-Architect & Programming
 CS360 Coursework at SNHU
 **Project Three — Warehouse Inventory**
 
