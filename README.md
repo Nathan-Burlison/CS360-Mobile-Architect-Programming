@@ -2,7 +2,7 @@
 CS360 Coursework at SNHU
 **Project Three — Warehouse Inventory**
 
-[Download the completed Android Studio project ZIP](Nathan_Burlison_Option_1_Inventory_App_Android_Studio_Project.zip)
+[[Download the completed Android Studio project ZIP](https://github.com/Nathan-Burlison/CS360-Mobile-Architect-Programming/blob/main/Mod%207/Nathan_Burlison_Inventory_App.zip)]
 
 **Requirements and goals**
 
